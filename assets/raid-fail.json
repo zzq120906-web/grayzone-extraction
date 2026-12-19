@@ -1,0 +1,14 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e228b24d31cd5ded60cfe76a83b0a13e/sfx/sfx-a87beceb-bfd7-43bb-a846-fdc619096b1e.mp3",
+  "meta": {
+    "duration": 1.992
+  },
+  "type": "sfx",
+  "source": {
+    "taskId": "8489e360-2d04-5c26-a910-9e4a66574f15",
+    "outputId": "战局失败"
+  },
+  "version": 1,
+  "description": "失败时低沉下行的低音嗡鸣，压抑厚重，两秒内缓慢收束，不要人声不要音乐",
+  "displayName": "战局失败"
+}

@@ -1,0 +1,14 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e228b24d31cd5ded60cfe76a83b0a13e/sfx/sfx-6cf3baee-19b1-414d-8d8f-83bf80d70973.mp3",
+  "meta": {
+    "duration": 0.389
+  },
+  "type": "sfx",
+  "source": {
+    "taskId": "6df888d5-5ab3-5cdc-a62b-97bbb92faf71",
+    "outputId": "拾取物资"
+  },
+  "version": 1,
+  "description": "拾取物资的轻脆卡扣声，尼龙袋与金属小物轻轻碰擦，短促干净衰减，不要人声",
+  "displayName": "拾取物资"
+}

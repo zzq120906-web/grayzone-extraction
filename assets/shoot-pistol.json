@@ -1,0 +1,14 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e228b24d31cd5ded60cfe76a83b0a13e/sfx/sfx-cd64bca9-c178-4bef-a886-2a3fabc80b05.mp3",
+  "meta": {
+    "duration": 0.404
+  },
+  "type": "sfx",
+  "source": {
+    "taskId": "be7ced0b-f85a-5216-a3b8-9cfeb5a92b47",
+    "outputId": "手枪射击"
+  },
+  "version": 1,
+  "description": "手枪短促枪响，清脆金属爆裂，近距离写实录音，带轻微空旷回声，不要人声不要音乐",
+  "displayName": "手枪射击"
+}

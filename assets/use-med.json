@@ -1,0 +1,14 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e228b24d31cd5ded60cfe76a83b0a13e/sfx/sfx-6c4193e8-2ee4-4b21-9bff-c28235731730.mp3",
+  "meta": {
+    "duration": 1.2
+  },
+  "type": "sfx",
+  "source": {
+    "taskId": "d6badf37-a6ac-5730-ad3a-2954247feb24",
+    "outputId": "使用药品"
+  },
+  "version": 1,
+  "description": "医疗包撕开包装与布料包扎的摩擦声，随后一声轻缓的恢复提示音，不要人声不要音乐",
+  "displayName": "使用药品"
+}

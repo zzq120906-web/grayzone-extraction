@@ -1,0 +1,29 @@
+<style>
+  .settlement-root { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(8, 11, 16, 0.78); font-family: system-ui, sans-serif; color: #dfe7ea; padding: 24px; }
+  .settlement-root .panel { width: 520px; max-width: 100%; background: linear-gradient(160deg, #1c242a, #10151a); border: 1px solid #33404a; border-radius: 14px; padding: 28px 32px; box-sizing: border-box; }
+  .settlement-root h1 { margin: 0; font-size: 30px; letter-spacing: 0.14em; }
+  .settlement-root .panel.success h1 { color: #9fc6a4; }
+  .settlement-root .panel.fail h1 { color: #c98a82; }
+  .subtitle { margin: 6px 0 0; color: #8fa4ad; font-size: 14px; }
+  .stats { display: flex; gap: 18px; margin: 20px 0; }
+  .stat { background: #161d22; border: 1px solid #2c3840; border-radius: 10px; padding: 12px 16px; flex: 1; }
+  .stat .num { font-size: 22px; }
+  .stat .label { font-size: 12px; color: #8fa4ad; }
+  .list { display: flex; flex-direction: column; gap: 8px; max-height: 200px; overflow: auto; margin-bottom: 20px; }
+  .bag-item { display: flex; justify-content: space-between; font-size: 14px; background: #161d22; padding: 8px 10px; border-radius: 8px; }
+  .bag-empty { font-size: 13px; color: #8fa4ad; }
+  .restart-btn { min-height: 48px; width: 100%; border: none; border-radius: 10px; background: #3f5a63; color: #eef5f6; font-size: 17px; letter-spacing: 0.16em; cursor: pointer; }
+</style>
+<div class="settlement-root">
+  <div class="panel" data-panel>
+    <h1 data-title>撤离成功</h1>
+    <p class="subtitle" data-subtitle></p>
+    <div class="stats">
+      <div class="stat"><div class="num" data-kills>0</div><div class="label">击杀</div></div>
+      <div class="stat"><div class="num" data-time>0:00</div><div class="label">存活时间</div></div>
+      <div class="stat"><div class="num" data-value>0</div><div class="label">带出价值</div></div>
+    </div>
+    <div class="list" data-list></div>
+    <button type="button" class="restart-btn" data-restart>返回战备</button>
+  </div>
+</div>

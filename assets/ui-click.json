@@ -1,0 +1,14 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e228b24d31cd5ded60cfe76a83b0a13e/sfx/sfx-fc8e4115-6911-4e92-89f5-7bcf21b1aa7d.mp3",
+  "meta": {
+    "duration": 0.2
+  },
+  "type": "sfx",
+  "source": {
+    "taskId": "aeb1604a-c9cc-5bd1-a51c-cd13d8fcf127",
+    "outputId": "界面点击"
+  },
+  "version": 1,
+  "description": "短促紧凑的界面点击声，低沉的金属与塑料质感，干净快速衰减，不要人声不要音乐",
+  "displayName": "界面点击"
+}

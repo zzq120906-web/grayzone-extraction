@@ -1,0 +1,14 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e228b24d31cd5ded60cfe76a83b0a13e/sfx/sfx-5275cc43-dee7-403a-96ad-0993c4d2787f.mp3",
+  "meta": {
+    "duration": 0.823
+  },
+  "type": "sfx",
+  "source": {
+    "taskId": "b86311a1-b00d-51b3-a747-3b5be4a50709",
+    "outputId": "换弹"
+  },
+  "version": 1,
+  "description": "枪械换弹机械声，弹匣插入的金属碰撞随后枪栓上膛的清脆咔哒，紧凑两段式，不要人声",
+  "displayName": "换弹"
+}

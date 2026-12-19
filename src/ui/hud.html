@@ -1,0 +1,81 @@
+<style>
+  .hud-root { position: absolute; inset: 0; pointer-events: none; font-family: system-ui, sans-serif; color: #dfe7ea; }
+  .hud-top-left { position: absolute; top: 18px; left: 18px; display: flex; flex-direction: column; gap: 8px; width: 240px; }
+  .bar-row { display: flex; align-items: center; gap: 8px; }
+  .bar-label { font-size: 12px; width: 34px; color: #9fb4ba; }
+  .bar-track { flex: 1; height: 12px; background: rgba(10, 14, 17, 0.7); border: 1px solid #2c3840; border-radius: 6px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 5px; }
+  .hp-fill { background: #6e8f6a; }
+  .armor-fill { background: #5a7d8c; }
+  .med-slot { font-size: 13px; color: #c8d6da; }
+  .hud-top-right { position: absolute; top: 18px; right: 18px; display: flex; flex-direction: column; gap: 6px; align-items: flex-end; font-size: 14px; }
+  .stat-line { background: rgba(10, 14, 17, 0.62); padding: 6px 12px; border-radius: 8px; border: 1px solid #2c3840; }
+  .hud-bottom-right { position: absolute; bottom: 22px; right: 22px; text-align: right; }
+  .ammo-count { font-size: 26px; letter-spacing: 0.08em; }
+  .ammo-reserve { font-size: 14px; color: #9fb4ba; }
+  .weapon-name { font-size: 13px; color: #b9c8cd; margin-top: 4px; }
+  .crosshair { position: absolute; left: 50%; top: 50%; width: 22px; height: 22px; transform: translate(-50%, -50%); }
+  .crosshair::before, .crosshair::after { content: ''; position: absolute; background: rgba(220, 232, 235, 0.85); }
+  .crosshair::before { left: 50%; top: 0; width: 2px; height: 100%; transform: translateX(-50%); }
+  .crosshair::after { top: 50%; left: 0; height: 2px; width: 100%; transform: translateY(-50%); }
+  .prompt { position: absolute; left: 50%; bottom: 120px; transform: translateX(-50%); font-size: 15px; background: rgba(10, 14, 17, 0.7); padding: 8px 16px; border-radius: 8px; border: 1px solid #33404a; }
+  .extract-wrap { position: absolute; left: 50%; top: 18%; transform: translateX(-50%); width: 280px; }
+  .extract-title { text-align: center; font-size: 13px; color: #8fc6d4; margin-bottom: 6px; }
+  .extract-track { height: 10px; background: rgba(10, 14, 17, 0.7); border: 1px solid #33404a; border-radius: 6px; overflow: hidden; }
+  .extract-fill { height: 100%; background: #6fa8b5; width: 0; }
+  .touch-controls { position: absolute; inset: 0; pointer-events: none; display: none; }
+  .touch-controls.visible { display: block; }
+  .touch-btn {
+    position: absolute; pointer-events: auto; min-width: 136px; min-height: 136px; border-radius: 50%;
+    background: rgba(28, 36, 42, 0.72); border: 1px solid #3c4a52; color: #dfe7ea; font-size: 16px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .touch-btn.fire { right: 26px; bottom: 120px; width: 144px; height: 144px; background: rgba(90, 58, 52, 0.72); }
+  .touch-btn.reload { right: 176px; bottom: 96px; }
+  .touch-btn.med { right: 26px; bottom: 250px; }
+  .touch-btn.bag { left: 26px; bottom: 120px; }
+  .touch-btn.interact { left: 26px; bottom: 250px; }
+  .bag-drawer {
+    position: absolute; right: 0; top: 0; bottom: 0; width: 320px; background: rgba(14, 19, 23, 0.92);
+    border-left: 1px solid #33404a; padding: 20px; box-sizing: border-box; pointer-events: auto; display: none;
+    flex-direction: column; gap: 10px;
+  }
+  .bag-drawer.open { display: flex; }
+  .bag-title { font-size: 16px; letter-spacing: 0.08em; }
+  .bag-list { display: flex; flex-direction: column; gap: 8px; overflow: auto; }
+  .bag-item { display: flex; justify-content: space-between; font-size: 14px; background: #161d22; padding: 8px 10px; border-radius: 8px; }
+  .bag-empty { font-size: 13px; color: #8fa4ad; }
+</style>
+<div class="hud-root">
+  <div class="hud-top-left">
+    <div class="bar-row"><span class="bar-label">生命</span><div class="bar-track"><div class="bar-fill hp-fill" data-hp></div></div></div>
+    <div class="bar-row"><span class="bar-label">护甲</span><div class="bar-track"><div class="bar-fill armor-fill" data-armor></div></div></div>
+    <div class="med-slot" data-med></div>
+  </div>
+  <div class="hud-top-right">
+    <div class="stat-line">击杀 <span data-kills>0</span></div>
+    <div class="stat-line">物资 <span data-loot-count>0</span> · <span data-loot-value>0</span> k</div>
+  </div>
+  <div class="hud-bottom-right">
+    <div class="ammo-count" data-ammo>--</div>
+    <div class="ammo-reserve">备弹 <span data-reserve>--</span></div>
+    <div class="weapon-name" data-weapon-name></div>
+  </div>
+  <div class="crosshair"></div>
+  <div class="prompt" data-prompt hidden></div>
+  <div class="extract-wrap" data-extract-wrap hidden>
+    <div class="extract-title">撤离中</div>
+    <div class="extract-track"><div class="extract-fill" data-extract></div></div>
+  </div>
+  <div class="touch-controls" data-touch>
+    <button type="button" class="touch-btn fire" data-hold="fire">开火</button>
+    <button type="button" class="touch-btn reload" data-action="reload">换弹</button>
+    <button type="button" class="touch-btn med" data-action="med">药品</button>
+    <button type="button" class="touch-btn bag" data-action="bag">背包</button>
+    <button type="button" class="touch-btn interact" data-action="interact">拾取</button>
+  </div>
+  <div class="bag-drawer" data-bag>
+    <div class="bag-title">背包 / 容器</div>
+    <div class="bag-list" data-loot-list></div>
+  </div>
+</div>

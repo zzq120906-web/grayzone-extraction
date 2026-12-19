@@ -1,0 +1,32 @@
+{
+  "name": "liko3d-game",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "seastar": {
+    "template": "liko3d-game-public-lite",
+    "templateVersion": 3,
+    "pluginVersion": "1.0.53"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build --logLevel error",
+    "build:playtest": "tsc && vite build --mode playtest --minify false --logLevel error",
+    "check": "node scripts/liko3d-check.mjs"
+  },
+  "dependencies": {
+    "@seastar/liko3d": "1.0.20",
+    "three": "0.185.0",
+    "@seastar/seastar-runtime": "0.8.1"
+  },
+  "devDependencies": {
+    "@seastar/game-asset-manifest": "^0.2.31",
+    "@types/three": "0.185.0",
+    "parse5": "^7.3.0",
+    "typescript": "~5.7.2",
+    "vite": "^6.2.0"
+  }
+}

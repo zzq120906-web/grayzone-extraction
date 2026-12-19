@@ -1,0 +1,17 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+dist-single/
+
+# 本地验收报告与临时文件
+.reports/
+.eval-tmp/
+*.log
+
+# Hub 本地状态与工作流技能
+.agents/
+.seastar-hub/
+.seastar-hub-managed.json
+.seastar-hub-profile.json

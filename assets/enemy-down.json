@@ -1,0 +1,14 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e228b24d31cd5ded60cfe76a83b0a13e/sfx/sfx-ac02d557-2cdd-42d2-b42f-1669d1f5a87a.mp3",
+  "meta": {
+    "duration": 0.798
+  },
+  "type": "sfx",
+  "source": {
+    "taskId": "d8f84652-4777-5554-ad21-16b2ddb1adf3",
+    "outputId": "敌人倒地"
+  },
+  "version": 1,
+  "description": "敌人倒地声，沉重躯体坠地伴随金属装具与弹匣轻撞，单次短促，不要人声不要音乐",
+  "displayName": "敌人倒地"
+}

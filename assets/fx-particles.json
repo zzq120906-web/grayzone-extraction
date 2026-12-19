@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "type": "image",
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-presets/fx-particles-fc335165.png",
+  "description": "Built-in particle atlas, 512x384, 4 columns x 3 rows of 128px white/grayscale cells for tinting. Row 0: soft-glow, spark, star, circle. Row 1: ring, shock-ring, smoke, shard. Row 2: confetti, streak, heart, droplet.",
+  "displayName": "FX Particles",
+  "meta": {
+    "width": 512,
+    "height": 384,
+    "tileable": "none"
+  }
+}

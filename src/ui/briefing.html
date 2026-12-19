@@ -1,0 +1,105 @@
+<style>
+  .briefing-root {
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    background: rgba(8, 11, 16, 0.72); padding: 24px; overflow: auto;
+    font-family: system-ui, sans-serif; color: #dfe7ea;
+  }
+  .briefing-root .panel {
+    width: 760px; max-width: 100%; background: linear-gradient(160deg, #1c242a, #10151a);
+    border: 1px solid #33404a; border-radius: 14px; padding: 28px 32px; box-sizing: border-box;
+    max-height: 100%; overflow: auto;
+  }
+  .briefing-header h1 { margin: 0; font-size: 34px; letter-spacing: 0.12em; color: #e8eef0; }
+  .subtitle { margin: 6px 0 0; color: #8fa4ad; font-size: 14px; letter-spacing: 0.08em; }
+  .block { margin-top: 22px; }
+  .block h2 { margin: 0 0 10px; font-size: 15px; color: #b9c8cd; letter-spacing: 0.06em; }
+  .options { display: flex; gap: 12px; flex-wrap: wrap; }
+  .option {
+    flex: 1 1 180px; min-width: 160px; background: #161d22; border: 1px solid #2c3840; border-radius: 10px;
+    padding: 12px 14px; color: #dfe7ea; text-align: left; cursor: pointer;
+    display: flex; flex-direction: column; gap: 4px;
+  }
+  .option strong { font-size: 15px; }
+  .option span { font-size: 12px; color: #8fa4ad; }
+  .option.active { border-color: #7d9aa5; background: #1d2a30; }
+  .briefing-footer { margin-top: 26px; display: flex; flex-direction: column; gap: 12px; align-items: stretch; }
+  .hint { margin: 0; font-size: 13px; color: #93a5ab; }
+  .start-btn {
+    min-height: 48px; border: none; border-radius: 10px; background: #3f5a63; color: #eef5f6;
+    font-size: 18px; letter-spacing: 0.18em; cursor: pointer;
+  }
+  .start-btn:hover { background: #4f7079; }
+</style>
+<div class="briefing-root">
+  <div class="panel">
+    <header class="briefing-header">
+      <h1>灰区撤离</h1>
+      <p class="subtitle">GRAY ZONE · 废弃工业区搜打撤行动</p>
+    </header>
+
+    <section class="block">
+      <h2>主武器</h2>
+      <div class="options" data-group="weaponId">
+        <button type="button" class="option" data-field="weaponId" data-value="pistol">
+          <strong>P-9 手枪</strong><span>半自动 · 初始制式</span>
+        </button>
+        <button type="button" class="option" data-field="weaponId" data-value="mp9">
+          <strong>MP-9 冲锋枪</strong><span>全自动高射速压制</span>
+        </button>
+        <button type="button" class="option" data-field="weaponId" data-value="ak74">
+          <strong>AK-74 步枪</strong><span>高单发伤害中距离</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>药品</h2>
+      <div class="options" data-group="medId">
+        <button type="button" class="option" data-field="medId" data-value="bandage">
+          <strong>绷带 ×2</strong><span>回复 30 生命</span>
+        </button>
+        <button type="button" class="option" data-field="medId" data-value="medkit">
+          <strong>急救包 ×1</strong><span>回复 70 生命</span>
+        </button>
+        <button type="button" class="option" data-field="medId" data-value="syringe">
+          <strong>止痛注射器 ×1</strong><span>回复 40 生命</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>容器</h2>
+      <div class="options" data-group="containerId">
+        <button type="button" class="option" data-field="containerId" data-value="backpack">
+          <strong>小型背包</strong><span>6 格拾取空间</span>
+        </button>
+        <button type="button" class="option" data-field="containerId" data-value="chestrig">
+          <strong>战术弹挂</strong><span>10 格拾取空间</span>
+        </button>
+        <button type="button" class="option" data-field="containerId" data-value="securecase">
+          <strong>保险箱</strong><span>6 格 · 阵亡保留一半</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>行动强度</h2>
+      <div class="options" data-group="difficulty">
+        <button type="button" class="option" data-field="difficulty" data-value="normal">
+          <strong>普通</strong><span>3 名巡逻兵 · 低威胁</span>
+        </button>
+        <button type="button" class="option" data-field="difficulty" data-value="classified">
+          <strong>机密</strong><span>4 名警戒兵 · 物资升值</span>
+        </button>
+        <button type="button" class="option" data-field="difficulty" data-value="secret">
+          <strong>绝密</strong><span>5 名精锐 · 高价值物资</span>
+        </button>
+      </div>
+    </section>
+
+    <footer class="briefing-footer">
+      <p class="hint">深入厂区搜集武器、变卖物与药品，抵达北侧撤离区带出物资；阵亡将丢失本局拾取物。</p>
+      <button type="button" class="start-btn" data-start>进入战局</button>
+    </footer>
+  </div>
+</div>

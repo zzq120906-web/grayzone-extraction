@@ -1,0 +1,14 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e228b24d31cd5ded60cfe76a83b0a13e/sfx/sfx-f9ee6663-70cc-4f71-b012-9102f79ae0d5.mp3",
+  "meta": {
+    "duration": 0.269
+  },
+  "type": "sfx",
+  "source": {
+    "taskId": "d783d026-cd25-5638-a21c-ba88673686fd",
+    "outputId": "命中反馈"
+  },
+  "version": 1,
+  "description": "子弹命中肉体的沉闷打击声，短促压抑，近距离拟音收录，不要人声不要音乐",
+  "displayName": "命中反馈"
+}

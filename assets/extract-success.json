@@ -1,0 +1,14 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e228b24d31cd5ded60cfe76a83b0a13e/sfx/sfx-f556fca3-756d-48f5-8d7f-cd44941b7cef.mp3",
+  "meta": {
+    "duration": 2.197
+  },
+  "type": "sfx",
+  "source": {
+    "taskId": "144935dd-6fae-5810-af71-7d199b2dc5a1",
+    "outputId": "撤离成功"
+  },
+  "version": 1,
+  "description": "撤离成功的低沉上行号角式提示，军事风格铜管质感，两到三秒，庄重收束，不要人声不要音乐",
+  "displayName": "撤离成功"
+}

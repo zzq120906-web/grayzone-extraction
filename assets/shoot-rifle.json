@@ -1,0 +1,14 @@
+{
+  "url": "https://lf-game.doubaocdn.com/obj/seastar-doubao-public-assets/persistent/hub-e228b24d31cd5ded60cfe76a83b0a13e/sfx/sfx-d6ba7b1d-4169-4167-9149-48774484b0ff.mp3",
+  "meta": {
+    "duration": 0.48
+  },
+  "type": "sfx",
+  "source": {
+    "taskId": "c2600ae4-f536-5724-a5bb-b8767800cf4d",
+    "outputId": "步枪射击"
+  },
+  "version": 1,
+  "description": "步枪与冲锋枪枪响，低沉有力的金属冲击，近距离写实录音，短促单次，不要人声不要音乐",
+  "displayName": "步枪射击"
+}
